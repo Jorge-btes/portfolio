@@ -1,17 +1,19 @@
-import {Roboto} from 'next/font/google';
-import './globals.css';
+import "./globals.css";
+import "./projects/Projects.css";
 
-const roboto = Roboto({
-  weight: ['400', '700'],
-  style: ['normal', 'italic'],
-  subsets: ['latin'],
-  display: 'swap',
-});
+export const metadata = {
+  title: {
+    default: "Jorge Bracamontes | Portfolio",
+    template: "%s | Jorge Bracamontes",
+  },
+  description:
+    "The portfolio of Jorge Bracamontes, a software engineering and technology account management student.",
+};
 
-export default function RootLayout({children}) {
+export default function RootLayout({ children }) {
   return (
-    <html lang="en">
-    <body className={roboto.className}>{children}</body>
+    <html lang="en" suppressHydrationWarning>
+      <body>{children}</body>
     </html>
-  )
+  );
 }
